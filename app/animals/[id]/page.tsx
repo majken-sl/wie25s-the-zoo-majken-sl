@@ -11,7 +11,7 @@ JSON.parse(localStorage.getItem("animals") || "[]"),
     );
 
 if(id) {
-    const found = animals.find((t) =>t.id === +id);
+    const found = animals.find((t) => t.id === +id);
 
 if(found) {
     return(
