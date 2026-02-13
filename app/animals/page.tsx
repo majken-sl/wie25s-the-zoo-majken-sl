@@ -19,8 +19,8 @@ const Animals = () => {
 
   return (
     <>
-    <h3>Animals</h3>
-    <ShowAnimals animals = {animals} />
+    <h3></h3>
+    <ShowAnimals animals={animals} />
     
     </>
   );
